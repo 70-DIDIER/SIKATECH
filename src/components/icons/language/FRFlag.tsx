@@ -1,0 +1,14 @@
+export const FRFlag: React.FC<React.SVGAttributes<{}>> = ({ ...rest }) => {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 640 480"
+      className="h-full"
+      {...rest}
+    >
+      <path fill="#0055a4" d="M0 0h213.3v480H0z" />
+      <path fill="#fff" d="M213.3 0h213.4v480H213.3z" />
+      <path fill="#ef4135" d="M426.7 0H640v480H426.7z" />
+    </svg>
+  );
+};
